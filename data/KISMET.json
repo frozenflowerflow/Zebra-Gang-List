@@ -1,0 +1,18 @@
+{
+    "id": 144423287,
+    "name": "KISMET",
+    "author": "ciibule",
+    "creators": ["ciibule"],
+    "verifier": "Void",
+    "verification": "https://medal.tv/games/geometry-dash/clips/nH09cYkZlR8tJ22ZI?invite=cr-MSxiRWUsNTkzMDkyOTMz",
+    "percentToQualify": "100",
+    "password": "Copy",
+    "records": [
+           {
+            "user": "Hotdoggs",
+            "link": "https://youtu.be/kslDyK_GvDQ",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
