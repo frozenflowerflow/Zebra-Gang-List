@@ -3,14 +3,14 @@
     "name": "Blade of Justice",
     "author": "Manix648",
     "creators": ["LazerBlitz Panman Manix648"],
-    "verifier": "shinxer",
+    "verifier": "Shinxer",
     "verification": "https://www.youtube.com/watch?v=6018CbEjA-4",
     "percentToQualify": "100",
     "password": "Copy",
     "records": [
                 {
             "user": "Hotdoggs",
-            "link": "https://medal.tv/games/geometry-dash/clips/kMzy1iwM6QRPC7AZ5",
+            "link": "https://youtu.be/4agMYuIiP5Q",
             "percent": 100,
             "hz": 240
                 },
@@ -25,6 +25,12 @@
             "link": "https://www.youtube.com/watch?v=6ggbyLN4Fn8",
             "percent": 100,
             "hz": 820
+                },
+                       {                
+            "user": "Void",
+            "link": "https://medal.tv/games/geometry-dash/clips/mMxCnMoH681BJ2aNp",
+            "percent": 100,
+            "hz": 180
                 }
     ]
 }
