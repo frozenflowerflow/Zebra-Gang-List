@@ -1,6 +1,6 @@
 {
     "id": 90661998,
-    "name": "Teehee Colon Three",
+    "name": "teehee colon three",
     "author": "Wolvyy",
     "creators": ["Wolvyy"],
     "verifier": "Trenity",
@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "password": "Copy",
     "records": [
+       {
+            "user": "Hotdoggs",
+            "link": "https://youtu.be/GdoHEaDbs_g",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
